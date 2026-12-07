@@ -101,9 +101,13 @@ Language: adult. Do not soften or sanitise.
 
 ## Reference Files
 
-@arcs/arc-breakdown.md
-@lore/veiled-choir.md
-@lore/raven-queen.md
-@characters/cast.md
-@characters/the-father-backstory.md
-@open-questions.md
+These are not loaded automatically.
+Before drafting, outlining, or deciding anything a file covers, read that file first.
+Never contradict what they establish.
+
+- [arcs/arc-breakdown.md](arcs/arc-breakdown.md) — arc-by-arc structure, beats, and brainstorm notes
+- [lore/veiled-choir.md](lore/veiled-choir.md) — the Choir's structure, the revenant dragon, the transmitter system, the master plan
+- [lore/raven-queen.md](lore/raven-queen.md) — the patron, pact mechanics, memory-cost track, tone
+- [characters/cast.md](characters/cast.md) — every character's known facts and TBDs
+- [characters/the-father-backstory.md](characters/the-father-backstory.md) — the father's past, the disappearance, the pact's terms
+- [open-questions.md](open-questions.md) — the full list of unresolved questions (do not answer without direction)
