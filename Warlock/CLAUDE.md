@@ -58,6 +58,18 @@ Language: adult. Do not soften or sanitise.
 - The pact is a transaction, not a blessing. Cold and precise.
 - The Raven Queen's true angle on the situation is not yet fully revealed
 
+### The Guide
+
+- The Raven Queen sends a guide: a talking squirrel ("he"), not yet named
+- He arrives after the first death the father witnesses — which is also the first time he sees someone turned undead
+- In that death, the father starts to collect the dying memory, but it is pulled back into the rising corpse — his first duty fails, and the Queen sends the guide because she noticed the theft
+- He gives the father the notebook for recording the memories of the dying, and reminds him to write in it
+- Laidback personality
+- Genuinely wants to help the father
+- Also keeps him to his word and reminds him of his promise
+- Anyone can see him, so he turns invisible to avoid being seen
+- He is not the Queen — his warmth is his own, and he speaks only for her terms
+
 ### The Wife
 
 - **Race:** Half-elf

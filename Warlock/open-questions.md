@@ -33,6 +33,15 @@ Grouped by topic.
 - Her final price in Arc V.
 - Does she release him at the end, retain him, or simply continue to watch?
 
+## The Guide (Talking Squirrel)
+
+- His name — or whether he has one.
+- What happens if the father doesn't write in the notebook?
+- Invisibility rules: can the father always see him, can he speak while invisible, and can anything else sense him — the dead, Choir mages, the wife?
+- Does he remember what the father has lost — and would he ever tell him?
+- Does his loyalty to the father ever exceed his loyalty to the Queen?
+- Does he survive?
+
 ## The Dragon — How Does the Father Stop It?
 
 The father is a low-level warlock.

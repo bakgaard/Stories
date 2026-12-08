@@ -64,6 +64,24 @@ He thinks he is serving the pact to find his daughter.
 He is.
 But he is also her ground-level asset in a territorial war against the undead.
 
+## Her Emissary — The Guide
+
+She does not walk beside the father.
+She sends a talking squirrel to do it (see: characters/cast.md, The Guide).
+
+The guide is laidback where she is still, and helpful where she is indifferent.
+That contrast is deliberate.
+He is not a softer face of the goddess.
+He is her bailiff with good manners.
+
+He arrives after the father's first witnessed death — a death that ends in someone being turned undead.
+The dying man's memory, which the father had begun to collect, is dragged back into the rising corpse.
+The guide is sent because she noticed a theft, not because it was time.
+He brings the notebook the memories of the dying are recorded in, and makes sure the father writes in it.
+
+He helps the father because a dead or broken warlock collects no memories.
+He reminds him of his vow because the vow is the contract.
+
 ## Open Questions
 
 - Does her interest in destroying the Choir's necromantic operations ever conflict with the father's goal of saving his daughter?

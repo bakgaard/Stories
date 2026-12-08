@@ -267,6 +267,7 @@ Not souls — memories.
 She wants the truth of people's final moments: their last words, last thoughts, the shape of their ending.
 
 The father must witness deaths and record what he sees in a ritual journal she provides.
+The journal is delivered by her guide — a talking squirrel who arrives after the first death the father witnesses (see: characters/cast.md, The Guide).
 He becomes her archivist in the world of the living.
 
 This aligns naturally with his path — the Choir leaves bodies behind, and every corpse is now a source of intelligence and a debt paid to his patron.

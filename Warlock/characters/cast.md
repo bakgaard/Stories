@@ -144,6 +144,73 @@ Observer.
 
 ---
 
+## The Guide (name TBD)
+
+**Role:** The Raven Queen's emissary at the father's side.
+Companion.
+Bailiff.
+**Status:** Confirmed — sent by the Raven Queen after the father's first witnessed death
+
+**What we know:**
+
+- A talking squirrel.
+  Male — referred to as "he".
+- No name yet
+- **Arrival:** he appears after the first death the father witnesses under the pact.
+  That death is also the first time the father sees someone turned undead — one event, not two.
+- **The stolen memory:** the father's first attempt at the pact's duty fails.
+  He begins to hear the dying man's last moments, then the memory is pulled back into the body as it rises.
+  What should have gone to the Queen is locked inside a walking corpse.
+  His first notebook entry is blank, or half a sentence.
+- **Why he arrives then:** the Queen did not send him on a schedule.
+  She noticed a theft.
+- **The notebook:** he gives the father the notebook in which to record the memories of the dying.
+  This is the ritual journal of the pact's first term.
+- He reminds the father to write in it.
+  Regularly.
+  Persistently.
+- Laidback.
+  Unhurried, wry, at ease in a way the father never is.
+- Genuinely wants to help him: points him at leads, keeps him alive, tells him when he is being stupid
+- Also keeps him to his word.
+  He reminds him of the promise he made: *"I'll give anything to find her."*
+- He is not the Raven Queen.
+  She does not comfort, and he does not speak for her feelings — only for her terms.
+  His warmth is his own.
+- **Visibility:** he is physically real, and anyone can see him.
+  So he turns invisible to avoid being seen — a talking squirrel at a man's shoulder draws attention.
+
+**Design notes (proposed, not canon):**
+
+- Why a squirrel: squirrels cache what they gather and forget where much of it is buried.
+  A creature of hoarding and forgetting, serving the goddess of memory.
+  He may be the one who carries the taken memories to her.
+- The stolen memory puts the Queen's grievance on the page from day one, before anyone explains it.
+  When the father later learns he is her agent against the undead, the reader has already seen why.
+  It is also the dragon in miniature: a stolen soul in a corpse, the same violation the climax is built on.
+- A possible line for him, after the blank entry: *"That one doesn't count. Not your fault. Not ours either."*
+- Two notebooks.
+  The daughter left a journal behind; the Queen sends him one to fill.
+  One he cannot decode, one he cannot stop writing in.
+- His ease is what makes the cost land.
+  He is casual about things that should be unbearable, because to him they are simply the terms.
+- The reminders are never threats.
+  Calm, almost friendly.
+  That is what makes them cruel.
+- Invisibility rules worth deciding early: can the father always see him, can he speak while invisible, and can anything else sense him — the dead, the Choir's mages, the wife?
+- Guardrail: he is never the butt of a joke, and he is never wrong about the pact.
+  He relieves tension without deflating it.
+
+**What is TBD:**
+
+- His name — or whether he has one
+- What happens if the father doesn't write in the notebook
+- Whether he remembers what the father has lost — her laugh, her voice, her face — and whether he would ever tell him
+- Whether his loyalty to the father ever exceeds his loyalty to the Queen
+- Whether he survives the book
+
+---
+
 ## The Veiled Choir (Organisation)
 
 **Role:** Antagonist force.
