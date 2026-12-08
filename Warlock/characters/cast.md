@@ -159,9 +159,12 @@ Bailiff.
 - **Arrival:** he appears after the first death the father witnesses under the pact.
   That death is also the first time the father sees someone turned undead — one event, not two.
 - **The stolen memory:** the father's first attempt at the pact's duty fails.
-  He begins to hear the dying man's last moments, then the memory is pulled back into the body as it rises.
-  What should have gone to the Queen is locked inside a walking corpse.
-  His first notebook entry is blank, or half a sentence.
+  He begins to hear the dying man's last moments, then the man's soul rises as a white-blue wisp, turns green, and is pulled away — possibly to feed the revenant dragon.
+  The memory goes with it and is lost; the corpse rises empty.
+  His first entry is only the dying man's last half-sentence.
+- **The notebook arrives already written in:** strangers' last words, each in a different hand, out of order — the Queen's forced message, which the father must reorder to find the still-house.
+  *"She's left you some reading."*
+- **Order of arrival:** he appears while the corpse lies still and starts to groan, explains what the father has just seen, and only hands over the notebook after the thing is put down (see [arc-2-first-death.md](../arcs/arc-2-first-death.md)).
 - **Why he arrives then:** the Queen did not send him on a schedule.
   She noticed a theft.
 - **The notebook:** he gives the father the notebook in which to record the memories of the dying.
@@ -187,8 +190,8 @@ Bailiff.
   He may be the one who carries the taken memories to her.
 - The stolen memory puts the Queen's grievance on the page from day one, before anyone explains it.
   When the father later learns he is her agent against the undead, the reader has already seen why.
-  It is also the dragon in miniature: a stolen soul in a corpse, the same violation the climax is built on.
-- A possible line for him, after the blank entry: *"That one doesn't count. Not your fault. Not ours either."*
+  It is also the dragon in miniature: a soul stolen from its crossing, the same violation the climax is built on.
+- A possible line for him, after the incomplete entry: *"That one doesn't count. Not your fault. Not ours either."*
 - Two notebooks.
   The daughter left a journal behind; the Queen sends him one to fill.
   One he cannot decode, one he cannot stop writing in.
@@ -208,6 +211,28 @@ Bailiff.
 - Whether he remembers what the father has lost — her laugh, her voice, her face — and whether he would ever tell him
 - Whether his loyalty to the father ever exceeds his loyalty to the Queen
 - Whether he survives the book
+
+---
+
+## The Ghoul Master (working name)
+
+**Role:** Choir operative.
+The first enemy the father meets, without ever seeing him.
+**Status:** Confirmed — appears (off-page) in the Arc II first-death scene
+
+**What we know:**
+
+- Works for, or on behalf of, the Veiled Choir
+- Forces a potion on the chained bandit and stabs him, turning him undead as he dies
+- Watches from cover to see whether the potion takes
+- Does not know who or what the father is — only that he has been discovered, and that the dying bandit had time to talk
+- Afterwards, rushes to clean up the apothecary's still-house the bandits supplied, because it leads to the Choir
+- Never seen directly in the scene: the single POV only shows his traces
+
+**What is TBD:**
+
+- His name — "the Ghoul Master" may be reworked (see [arc-2-first-death.md](../arcs/arc-2-first-death.md) for alternatives)
+- His rank in the Choir, and whether the father ever meets him face to face
 
 ---
 

@@ -75,9 +75,15 @@ He is not a softer face of the goddess.
 He is her bailiff with good manners.
 
 He arrives after the father's first witnessed death — a death that ends in someone being turned undead.
-The dying man's memory, which the father had begun to collect, is dragged back into the rising corpse.
+The dying man's soul, and with it the memory the father had begun to collect, is pulled away before it can cross — a white-blue wisp turning green — and the corpse rises empty.
 The guide is sent because she noticed a theft, not because it was time.
 He brings the notebook the memories of the dying are recorded in, and makes sure the father writes in it.
+
+The notebook does not arrive empty.
+Its first pages hold the last words of strangers — ordinary deaths near the Choir's operation, each in a different hand, out of order.
+She cannot simply tell the father where to go: she sees threads, not tapestries, and she can only pass on what her dead saw, in their own words.
+He has to put them in order.
+This is how she speaks when she must — rarely, never as comfort, and never enough on its own.
 
 He helps the father because a dead or broken warlock collects no memories.
 He reminds him of his vow because the vow is the contract.

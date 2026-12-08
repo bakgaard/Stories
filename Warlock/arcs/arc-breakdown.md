@@ -58,11 +58,12 @@
 - The first death he witnesses under the pact is also the first time he sees someone turned undead.
   One event.
   He kneels by the dying man and starts to hear his last moments — a name, a smell, a fragment.
-  Then the memory is pulled back into the body, and the corpse stands up.
+  Then his soul is pulled away — a white-blue wisp turning green — the memory is lost with it, and the corpse stands up.
   His first attempt at the pact's duty fails: what belonged to the Queen has been stolen.
   Afterwards, the Raven Queen's guide arrives: a talking squirrel, laidback, helpful, and insistent on the vow.
   He gives the father the notebook for the memories of the dying, and reminds him to write in it.
   Anyone can see the squirrel, so he turns invisible to avoid being seen.
+  Scene outline: [arc-2-first-death.md](arc-2-first-death.md).
 
 **Open brainstorm:**
 

@@ -45,6 +45,11 @@ He married a half-elf woman: beautiful, brilliant, and far more powerful than hi
 She is a wizard of considerable skill, an aide to the Council, meticulous and politically connected.
 He loves her with the quiet certainty of a man who knows he married above himself and decided not to care.
 
+Her wedding gift to him was a shortsword.
+He has never really used it.
+It hangs where a businessman keeps a sword: somewhere visible, and out of reach.
+He first uses it in Arc II, to finish the first undead he meets (see [arc-2-first-death.md](../arcs/arc-2-first-death.md)).
+
 ---
 
 ## The Children

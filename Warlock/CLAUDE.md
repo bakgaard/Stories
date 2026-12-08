@@ -62,7 +62,7 @@ Language: adult. Do not soften or sanitise.
 
 - The Raven Queen sends a guide: a talking squirrel ("he"), not yet named
 - He arrives after the first death the father witnesses — which is also the first time he sees someone turned undead
-- In that death, the father starts to collect the dying memory, but it is pulled back into the rising corpse — his first duty fails, and the Queen sends the guide because she noticed the theft
+- In that death, the father starts to collect the dying memory, but the soul is pulled away before it can cross, taking the memory with it, and the corpse rises — his first duty fails, and the Queen sends the guide because she noticed the theft
 - He gives the father the notebook for recording the memories of the dying, and reminds him to write in it
 - Laidback personality
 - Genuinely wants to help the father
@@ -118,6 +118,7 @@ Before drafting, outlining, or deciding anything a file covers, read that file f
 Never contradict what they establish.
 
 - [arcs/arc-breakdown.md](arcs/arc-breakdown.md) — arc-by-arc structure, beats, and brainstorm notes
+- [arcs/arc-2-first-death.md](arcs/arc-2-first-death.md) — scene outline: the bandit camp, the first death, the squirrel's arrival
 - [lore/veiled-choir.md](lore/veiled-choir.md) — the Choir's structure, the revenant dragon, the transmitter system, the master plan
 - [lore/raven-queen.md](lore/raven-queen.md) — the patron, pact mechanics, memory-cost track, tone
 - [characters/cast.md](characters/cast.md) — every character's known facts and TBDs
