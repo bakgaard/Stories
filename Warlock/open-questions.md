@@ -8,25 +8,18 @@ Grouped by topic.
 ## The Veiled Choir
 
 - The Regional Architect — identity, background, and prior connection (if any) to the father.
-- The necromantic supply chain — now that we know what the cages contain and that the daughter helped stock them, what are the specific sources and routes?
-  This may tie into the wife's criminal network.
-- How does the Choir deal with the aftermath of the daughter's sabotage?
-  Their supply chain is severed, their future crises are locked away, and their dragon is uncontrollable.
-  Do they adapt or collapse?
+- How the Choir got hold of the wife's transmitter.
 
 ## The Father
 
-- Do the two men he had killed come back as undead?
-  The Choir's necromantic operations could drag them back — a collision of past and present.
+- Who the two men he had killed were.
+  (They are from years back, and do not return as undead.)
 - His name — still considering withholding or delaying.
 
 ## The Convergence (see [arcs/convergence.md](arcs/convergence.md))
 
-- Is there an earlier chance meeting between father and daughter, or is the twist chapter the first?
 - Whose body loses its soul and turns undead in the twist chapter — a stranger, a Choir worker, someone she knows?
-- Who takes the daughter in the twist chapter: the Ghoul Master, or the mentor who recruited her, turning openly evil in front of her?
-- How the ring and the address reach the father — and whether the squirrel recognises the ring first.
-- Is "switching the machine on" the transmitter going ON — and does the wife recognise it as the one she built?
+- Who takes the daughter: the Ghoul Master, or the mentor who recruited her, turning openly evil in front of her?
 - Do the wife and the son know he is working for her?
 
 ## The Daughter

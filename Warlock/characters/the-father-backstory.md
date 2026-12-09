@@ -21,6 +21,8 @@ Promises made on the Council's behalf without their knowledge.
 Threats, when promises weren't enough.
 
 Twice, he had someone killed.
+Both were years before the story begins.
+They do not come back as undead.
 
 Not in anger.
 Not for personal gain.
@@ -453,7 +455,6 @@ His goals and hers overlap — for now.
 
 ## Open Questions (remaining)
 
-- The two men the father had killed — do they come back as undead?
   The Choir's necromantic operations could drag them back, which would be both a narrative gut-punch and a direct collision of the father's past with his present.
 - What specific form do the Choir's undead take?
   Mindless husks, bound spirits, something stranger?

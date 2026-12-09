@@ -39,7 +39,7 @@ Language: adult. Do not soften or sanitise.
 - **POV:** Alternating close third — the father and the daughter.
   No POV for the wife or the son.
 - **The twist chapter:** the father finds the daughter and does not recognise her (he has lost her face).
-  She is taken away, calling *"Dad!"*
+  She is taken away — by the Ghoul Master or her mentor, not yet decided — and calls *"Dad!"*
   The next chapter rolls back about five minutes and replays the meeting from her side.
 - **Tone:** Dark fantasy, adult language and content throughout
 - **Arc count:** Six arcs (see @arcs/arc-breakdown.md)
@@ -99,7 +99,8 @@ Language: adult. Do not soften or sanitise.
 - She travels a different road from the father: recruits, manpower, then the suppliers, then the machine.
   He finds her trail later.
 - At the machine she finds the daughter held captive behind a gate that looks — to her, reading her own architecture — as if switching the machine on will open it.
-  She switches it on.
+  She starts it with her own magic — she had seized the machine's starter in her rampage through the suppliers, so nothing else can.
+  Starting it wakes the dragon.
   The gate is a dummy and does not open.
   She reads the lattice and sees the power is not going to the gate — it is being sent somewhere else.
 - Traded Council intelligence and arcane access to Choir-adjacent operatives in exchange for help finding the daughter
@@ -125,7 +126,7 @@ Language: adult. Do not soften or sanitise.
 - She keeps a ledger of ember-salt and machine parts, and knows where the deliveries go
 - She is told the green streaks of the pulled souls are prayers, reaching the machine for protection
 - She learns the truth at the twist chapter, when she sees a contaminated soul torn away at the turning, the same green as the prayers
-- She leaves him the family ring, with the delivery address
+- She drops the family ring and the parchment with the delivery address; the squirrel finds them
 - **Her final choice (Arc V):** TO BE DETERMINED
 
 ---
@@ -136,8 +137,7 @@ Language: adult. Do not soften or sanitise.
 2. Does the daughter come home — and if so, on whose terms?
 3. What is The Raven Queen's final price in Arc V?
 4. What specific form do the Choir's undead take — mindless husks, bound spirits, something stranger?
-5. Do the two men the father had killed come back as undead?
-6. Does the Raven Queen's interest in destroying the Choir's necromantic operations ever conflict with the father's goal of saving his daughter?
+5. Does the Raven Queen's interest in destroying the Choir's necromantic operations ever conflict with the father's goal of saving his daughter?
 
 ---
 

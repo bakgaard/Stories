@@ -20,7 +20,7 @@ Every character approaches it from a different end, and each believes their piec
 | Daughter | **the ledger** | ember-salt and machine parts, and where they are delivered | a defence for the people the Council abandons |
 | Wife | **the money road** | the gang's buyers and suppliers, then the machine's supplier | the people who took her daughter |
 | Son | **the missing road** | bounties on the disappeared, paid by his mother's people | coin and a hunt |
-| Ghoul Master | the plague | outbreaks | a weapon |
+| Ghoul Master | the plague | outbreaks and turnings | the plan — he knows it |
 
 ---
 
@@ -56,10 +56,14 @@ Every character approaches it from a different end, and each believes their piec
 ## The wife — the money road
 
 - Her new recruits from the gang give her what they know: who they worked with, and what they traded.
+- The Choir's supply chain runs through the criminal network she takes over.
+  She repurposes it: not killing people for bodies, but guards, gangs, and brutes.
 - She does not go to the still-house.
   She goes after the money.
 - **Sequence:** more manpower → the suppliers → the machine's supplier → the machine.
 - Her end goal: find whoever took her daughter, crush them, then find a way to take power in the city.
+- In her rampage through the suppliers she seizes — perhaps destroys — the machine's starter, without knowing what it is.
+  From then on only her magic can start the machine.
 - She hires muscle, including — through a lieutenant — the son's crew.
 
 ## The son — the missing road
@@ -73,10 +77,10 @@ Every character approaches it from a different end, and each believes their piec
 ## The Ghoul Master — the plague
 
 - His job is to spread a plague: the zombie-potion.
+- He knows the Choir's plan.
+  He oversees the turnings: that the body rises, and that the soul comes out green.
 - At the camp he was cleaning up, and found the last man the wife left alive.
-  Tobin was a field test.
-- He does not harvest souls.
-  Where they go is not his department.
+  Tobin was a field test, and the father interrupted it.
 
 ## The Raven Queen
 
@@ -116,21 +120,29 @@ So the daughter sees all three in order, in one body: the soul torn out, the bod
 ## The twist chapter
 
 **Timing:** after the mid-point cost — the father no longer remembers her face.
+This is the first time they have seen each other since she left home.
+
+**Why she is captured, not used:** the wife has taken the machine's starter, so only the wife's magic can start it.
+The daughter becomes the bait.
 
 ### His chapter
 
 - He investigates a new site.
   She is there.
+  So is the Ghoul Master, overseeing a turning.
 - He sees her and does not recognise her.
 - A contaminated body at the site loses its soul — the green streak tears loose and flies toward the machine.
 - The body turns undead.
 - It attacks him.
   He kills it.
 - She stands there in disbelief — that she has been found, and that he does not know her.
-- She is seized and taken away.
+- She is seized and taken away — by the Ghoul Master, or by her mentor.
   She calls out: *"Dad!"*
-- She leaves the family ring, with the delivery address.
-  He finds it after.
+- She drops the family ring and the parchment with the delivery address.
+- The squirrel finds them.
+  He hands the father the ring, and reads the address — to him, the better clue.
+- The father realises he does not know her face at all.
+  But the girl was his daughter.
 
 ### Her chapter
 
@@ -141,15 +153,14 @@ So the daughter sees all three in order, in one body: the soul torn out, the bod
 - She decides to leave the Choir and go back to her father.
 - He looks straight at her and does not know her.
 - She is taken.
+  She drops the ring and the address.
 
 **Still open:**
 
-- Is there an earlier chance meeting where neither knows the other, or is this the first time they see each other?
+- Whose body loses its soul and turns undead.
 - Who takes her — two candidates:
-  - **The Ghoul Master.**
+  - **The Ghoul Master**, who is at the site overseeing the turning.
   - **The mentor who recruited her** (the Pallid Table talent scout), who turns openly evil in front of her.
-- How the ring and the address reach him: dropped, pressed into his hand, left where she knew he would search.
-- Does the squirrel recognise the ring before the father does?
 
 ---
 
@@ -160,7 +171,7 @@ So the daughter sees all three in order, in one body: the soul torn out, the bod
 - The gate is built from her own resonance-cage architecture.
   Reading the lattice, she sees what she would have built: a seal that holds while the signal is off and releases when it is on.
   The Choir built it to be read correctly by exactly one person.
-- She switches the machine on.
+- She starts the machine with her own magic — since she took the starter, nothing else can.
 - **The gate is a dummy.**
   It does not open, and was never going to.
 - Reading her own lattice, she sees that the power is not flowing to the gate.
@@ -168,15 +179,13 @@ So the daughter sees all three in order, in one body: the soul torn out, the bod
   That is how she knows she has been used — after the switch is thrown.
 - The dragon wakes.
 
-**Still open — what "switching it on" means.**
-The machine is already pulling souls before the wife arrives.
-Proposed: the pull is one part of the machine and has run since step 2 of the timeline.
-What she switches on is the transmitter — her own design — and ON is what wakes the dragon.
-Also open: does she recognise the transmitter as the one she built and handed over?
+**What "switching it on" means:** waking the dragon.
+By then the machine has stored enough souls to wake it, and the machine still controls it.
 
-**Still open — the daughter's sabotage:**
-canon has her destroying the transmitter after learning she was leverage against her mother.
-How and where she learns that while held is not yet decided.
+**The daughter's sabotage:** she destroys the transmitter after activation, and the dragon can no longer be controlled.
+The Choir, outed, pulls the plug: they cannot risk being revealed, so they let things stand and leave her alone.
+
+**Still open:** how and where she learns, while held, that she was leverage against her mother.
 
 ---
 
@@ -189,8 +198,8 @@ How and where she learns that while held is not yet decided.
 4. The father finds the wife's cold trail.
 5. **The twist chapter.**
    The undead, the pull, her horror, her capture.
-   He finds the ring and the address.
-6. The wife reaches the machine, reads the gate, and switches it on.
+   She is taken; the squirrel finds the ring and the address.
+6. The wife reaches the machine, reads the gate, and starts it with her magic.
    The gate stays shut; the power goes somewhere else.
 7. The dragon wakes.
    Everyone is now heading for the same place — the father following the compass he has had since step 2.

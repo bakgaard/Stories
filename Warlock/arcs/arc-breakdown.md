@@ -139,10 +139,10 @@ For what every character is doing after the first death, and how their roads mee
 - **The twist chapter** (after the face is gone): he finds her and does not recognise her.
   A contaminated body loses its soul, turns undead, and attacks him; he kills it.
   She sees all of it and understands what the prayers are.
-  She is taken, calling *"Dad!"*
-  She leaves the family ring and the delivery address.
+  She is taken (by the Ghoul Master or her mentor); she calls *"Dad!"*
+  She drops the family ring and the delivery address, and the squirrel finds them.
   The next chapter replays it from her side, starting about five minutes earlier.
-- The wife reaches the machine, finds the daughter held behind a gate built from her own architecture, and switches the machine on.
+- The wife reaches the machine, finds the daughter held behind a gate built from her own architecture, and starts the machine with her own magic.
   The gate is a dummy and stays shut.
   She sees the power being sent somewhere else.
   The dragon wakes.

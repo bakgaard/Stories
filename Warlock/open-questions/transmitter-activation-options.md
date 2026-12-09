@@ -1,5 +1,11 @@
 # Transmitter First Activation — Options
 
+> **Superseded.**
+> Decided: the wife seized the machine's starter in her rampage through the suppliers, so only her magic can start it.
+> The Choir captures the daughter as bait and holds her behind a dummy gate that seems to need the machine started.
+> Starting it wakes the dragon.
+> See [arcs/convergence.md](../arcs/convergence.md).
+
 The wife activates the transmitter (ON) for the first time.
 She believes this action leads to getting the daughter back.
 The Choir planned for her to do this — they need her to.

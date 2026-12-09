@@ -54,8 +54,9 @@ Slow to gather, small, hard to get: the daughter counts it in her ledger.
 
 The Ghoul Master spreads a plague: a zombie-potion.
 Tobin Hask was a field test, the last man left alive after the wife's visit to the camp.
-The Ghoul Master does not harvest souls.
-Where they go is someone else's department.
+The Ghoul Master knows the Choir's plan.
+His job is to oversee the turning: that the body actually rises, and that the soul comes out green.
+At Tobin's camp, and again at the twist chapter, he is interrupted by the father.
 
 ### The pull
 
@@ -85,7 +86,7 @@ The Choir is building something that protects the people who cannot pay.
 The daughter is later held captive inside the machine, behind a gate built from the wife's own resonance-cage architecture.
 Reading it, the wife sees a seal that holds while the signal is off and releases when it is on.
 The Choir built it to be read correctly by exactly one person.
-She switches the machine on.
+She starts the machine with her own magic — by then, the only thing that can (see Waking the Dragon below).
 
 The gate is a dummy.
 It does not open; it was never going to.
@@ -100,7 +101,7 @@ It flies, it kills, it cannot be reasoned with.
 It does not spread a curse or raise the dead it kills.
 It is a single, devastating entity — a siege weapon made of bone and stolen souls.
 
-The dragon is controlled through a **resonance cage receiver** — part of a transmitter/receiver system the wife built (see: The Transmitter below).
+The dragon is controlled through a **resonance cage receiver**, driven by a transmitter the wife built years before for a good purpose (see: The Transmitter below).
 When the transmitter is ON, the receiver is active and the dragon is animated.
 When the transmitter is OFF, the receiver dies and the dragon falls.
 
@@ -112,7 +113,26 @@ The transmitter can be turned ON again whenever they need another crisis.
 A controllable catastrophe.
 A repeatable one.
 
+### Waking the dragon
+
+"Switching the machine on" means waking the dragon.
+By then the machine has stored enough souls — ember-salt first, then the pull — to wake it, and the machine can still control it.
+
+The machine was meant to have a starter.
+The wife, rampaging through the suppliers, seized it — perhaps destroyed it — without knowing what it was.
+Now only her magic can start the machine: it is built on her architecture.
+
+Losing the starter early gives the Choir time to make a new plan.
+That is why the daughter is captured instead of simply used: she is the bait that brings the wife to the machine, in front of a gate that seems to need it switched on.
+
+Destroying the transmitter after activation means the dragon can no longer be controlled.
+
 ## The Transmitter and Receiver System
+
+> **Revised.**
+> The transmitter is an older device the wife built for a good purpose, not a containment system the Choir talked her into.
+> The Choir repurposed it as the dragon's control.
+> The containment cages are dropped.
 
 ### Origin — The Resonance Cages
 
@@ -123,47 +143,35 @@ Small, elegant, useless things sitting on shelves at home.
 
 ### The Wife's Construction
 
-The Choir convinces the wife to build a **transmitter/receiver system** based on the resonance cage architecture.
-The transmitter broadcasts a single signal: ON or OFF.
-Receivers respond accordingly — ON activates them, OFF deactivates them.
+The transmitter is an **older device** — an elder piece of the wife's work, built on the resonance cage architecture.
+She built it to do good.
 
-The wife's intended purpose: **arcane containment cages**.
-The receivers power the seals on containment vessels holding dangerous things — cursed artifacts, captured creatures, unstable magical sites.
-When the transmitter is ON, the cages are sealed.
-Legitimate, useful work.
-The wife builds it because it needs building and she is the only one with the skill.
+It is, in effect, **magical electricity**.
+It does two things:
 
-She hands the transmitter to what she believes is a legitimate authority.
-It is not.
+- **It broadcasts a signal without wires** — receivers anywhere in range answer it.
+- **It carries power** — enough to drive a motor, a magical one, at the far end.
+
+She meant it for the city: power and signal sent where they were needed, without lines or runners.
+
+The Choir got hold of it and repurposed it as the dragon's control.
+How they got it is open.
 
 ### The Choir's Additions
 
-Without the wife's knowledge, the Choir attaches a receiver to the revenant dragon.
+Without the wife's knowledge, the Choir attaches a receiver to the revenant dragon, and builds the machine around her device.
+The dragon is the motor at the far end.
+The signal is its leash.
 ON = dragon animated.
 OFF = dragon dead.
 
 The wife does not know the dragon exists.
-The two systems — containment cages and dragon — share the same transmitter but have nothing else in common from her perspective.
-The connection is invisible because the Choir compartmentalised it.
-
-### What the Cages Contain
-
-The containment cages are not empty gestures.
-They hold the Choir's own operational resources:
-
-- **Necromantic reagents** — rare, difficult to replace, essential to their broader operations
-- **Bound spirits** — fuel for rituals and future undead
-- **Future threats** — creatures and horrors the Choir planned to release as future controllable crises, each one a new opportunity to play saviour with the Council
-
-The cages are the Choir's long game.
-The dragon is act one.
-The cages are acts two through ten.
+She built something good, and the Choir turned it into a leash.
 
 ### The Daughter's Role in the Supply Chain
 
 The daughter's real contribution to the Choir was not magical — it was **logistical**.
-She helped organise the supply chain: the movement of reagents, materials, and resources into the containment network.
-She knows what is in the cages because she helped put it there.
+She helped organise the supply chain: the movement of ember-salt, materials, and machine parts to the machine.
 She does not know about the dragon — the Choir's compartmentalisation kept it outside her visibility.
 
 Concretely, she keeps a ledger: ember-salt, machine parts (transmitter components, and a "harness" nobody explains — the dragon's receiver), and the delivery address.
@@ -178,7 +186,7 @@ Learning she was leverage comes later, while she is held, and is what turns horr
 
 When the daughter discovers she was chosen as leverage against her mother — not for herself — she wants to hurt the Choir.
 
-She recognises the resonance cage architecture in the containment system.
+She recognises the resonance cage architecture in the transmitter.
 It is her design — hers and her mother's.
 She knows every structural weakness because she helped create the foundation.
 
@@ -186,21 +194,21 @@ She destroys the transmitter.
 
 This is not impulse.
 It is calculated revenge from someone who understood the organisation from the inside.
-She knows that destroying the transmitter while it is ON locks every receiver in its current state permanently:
+She means to cut the machine off at its source.
 
-- The containment cages stay sealed.
-  The Choir's reagents, bound spirits, and future threats are locked away forever.
-  Their supply chain is severed.
-  Their long game is dead.
-- The dragon stays animated.
-  She does not know this.
-  She has no idea a receiver was attached to a revenant dragon.
+What she does not know: the dragon has already been woken.
+Destroying the transmitter after activation does not stop it.
+It only means it can no longer be controlled.
+She has no idea a receiver was attached to a revenant dragon.
 
 The Choir's own compartmentalisation is what makes her sabotage so much worse than she intended.
 If they had trusted her with the full picture, she might have made a different choice.
 They didn't, because she was never really one of them.
 
 The dragon is now loose with no kill switch.
+
+**The Choir's response:** once the daughter has outed them, they pull the plug.
+They cannot risk being revealed, so they let things stand as they are, withdraw, and leave her alone.
 The Choir's controllable catastrophe is permanent.
 And the daughter — who acted with precision and fury — has no idea what she unleashed.
 
@@ -299,33 +307,25 @@ The Choir benefits from both:
 - The criminal network she runs overlaps with the Choir's own supply chain.
   Her smuggling routes move necromantic reagents alongside stolen goods.
   Every time she strengthens the network, she strengthens the pipeline feeding the Choir's undead.
+- She is taking the network over for a new purpose.
+  Not killing people for bodies: she wants guards, gangs, and brutes — manpower.
 
 She is being steered — allowed to succeed at the parts that serve the Choir, blocked at the parts that don't.
 She does not know this — or she knows and has decided it is an acceptable cost.
 
-### Phase 3 — The Transmitter
+### Phase 3 — The Machine
 
-The containment system is the endgame of the wife's operation — not a desperate improvisation.
+The transmitter is the wife's older device, built for a good purpose (see The Wife's Construction above).
+The Choir repurposes it as the control for the revenant dragon and builds the machine around it.
 
-As she shuts down parts of the network, she finds things that cannot simply be destroyed: dangerous magical threats that need containment.
-Cursed artifacts, unstable sites, captured creatures — things that will cause harm if left unsealed.
-The problems are genuine.
-The Choir made sure of that.
+In her rampage through the suppliers she seizes — perhaps destroys — the machine's starter, without knowing what it is.
+Now only her magic can start it.
+The Choir captures the daughter as bait and holds her behind a dummy gate that seems to need the machine started.
+The wife starts it.
+The dragon wakes.
 
-She builds a **transmitter/receiver system** — receivers that seal the containment cages, controlled by a central transmitter.
-ON = sealed.
-OFF = released.
-She uses the resonance cage architecture she developed with her daughter.
-
-She builds the transmitter and the receivers.
-She hands the transmitter to what she believes is a legitimate authority.
-
-What she does not know: the Choir attaches an additional receiver to a revenant dragon.
-ON = animated.
-Her containment system is now also the dragon's leash.
 The wife's elegant architecture — born from a mother-daughter hobby — becomes the skeleton of the Choir's weapon.
-
-She built the thing that makes the Choir unstoppable, and she built it with love.
+She built something good, and she built it with love, and it is the thing that makes the Choir unstoppable.
 
 ### Phase 4 — The Wife Becomes the Crisis
 

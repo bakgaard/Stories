@@ -41,11 +41,10 @@ POV character — alternating chapters with the father, close third, knowing onl
 - The Choir offered her something real: power, identity, a sense of purpose she never found at home
 - She has been recruited, not broken
 - She is fully aware her father is coming
-- Her real contribution to the Choir was logistical — she helped organise the supply chain, moving reagents and materials into the containment network
-- She knows what is in the containment cages because she helped put it there
+- Her real contribution to the Choir was logistical — she helped organise the supply chain, moving ember-salt, materials, and machine parts to the machine
 - She shares a private craft with her mother: resonance cages — crystalline lattice structures they designed together as a pastime
 - In Arc V, she discovers she was chosen as leverage against her mother, not for herself
-- She destroys the transmitter as calculated revenge — recognises her own architecture, knows the structural weaknesses, and locks the containment cages permanently, severing the Choir's supply chain and long game
+- She destroys the transmitter as calculated revenge — recognises her own architecture and knows the structural weaknesses — but the dragon is already awake, and now it cannot be controlled
 - She does not know a receiver was attached to a revenant dragon — the Choir's compartmentalisation kept it outside her visibility
 - Her sabotage makes the dragon permanently unkillable via the transmitter
 - A reformer: she left to change a broken system, and her parents are deep inside it
@@ -56,8 +55,10 @@ POV character — alternating chapters with the father, close third, knowing onl
 - **The twist chapter:** the father finds her and does not recognise her.
   A contaminated body loses its soul, turns undead, and attacks him; he kills it.
   She sees all of it and understands.
-  She decides to go back to him, and is taken, calling *"Dad!"*
-  She leaves him the ring and the address.
+  She decides to go back to him, and is taken (by the Ghoul Master or her mentor); she calls *"Dad!"*
+  She drops the ring and the parchment with the address.
+  The squirrel finds them, hands the father the ring, and reads the address.
+  The father realises he does not know her face at all — but the girl was his daughter.
   Her chapter replays the meeting from about five minutes earlier (see [convergence.md](../arcs/convergence.md))
 
 **What is TBD:**
@@ -89,8 +90,8 @@ That is the point.
 - Went rogue on the Council but not the city — everything she did is what the Council should have done
 - Took command of a leaderless mercenary company for the physical legwork — clearing locations, securing sites
 - Built a criminal network by offering wizard-level protection to smugglers and fences in exchange for their intelligence apparatus
-- Built a transmitter/receiver system based on a resonance cage architecture she developed with her daughter — intended to seal arcane containment cages holding dangerous threats she found while dismantling the network
-- Handed the transmitter to what she believed was a legitimate authority — it was not
+- Built a transmitter years before, on the resonance cage architecture she developed with her daughter, for the city: magical electricity — a signal broadcast without wires, and power to drive a magical motor at the far end
+- The Choir got hold of it (how is open) and repurposed it as the control for the revenant dragon
 - The Choir secretly attached a receiver to a revenant dragon, making her system the dragon's leash without her knowledge
 - From the Council's perspective, she became a rogue aide commanding a mercenary force and running a criminal network — a crisis they could not solve publicly
 - The Choir used her crisis as leverage to offer the Council a "partnership" — gaining a seat at the table
@@ -102,7 +103,7 @@ That is the point.
 - Takes a different road from the father: her new recruits tell her who they worked with and what they traded, and she goes after the money — more manpower, the suppliers, the machine's supplier, the machine
 - End goal: find whoever took her daughter, crush them, then take power in the city
 - At the machine, finds the daughter held behind a gate built from her own architecture, which reads as if switching the machine on will open it.
-  She switches it on.
+  She starts it with her own magic — she had seized the starter in her rampage through the suppliers, so nothing else can.
   The gate is a dummy and stays shut; she sees the power being sent somewhere else, and the dragon wakes
 
 **What is TBD:**
@@ -246,7 +247,8 @@ The first enemy the father meets, without ever seeing him.
 - Forces a potion on the chained bandit and stabs him, turning him undead as he dies
 - His job is to spread a plague — the zombie-potion.
   At the camp he was cleaning up, and tested it on the last man the wife left alive.
-- He does not harvest souls; where they go is not his department
+- Knows the Choir's plan: he oversees the turnings — that the body rises and the soul comes out green
+- Is interrupted by the father twice: at Tobin's camp, and at the twist chapter, where he may be the one who takes the daughter
 - Watches from cover to see whether the potion takes
 - Does not know who or what the father is — only that he has been discovered, and that the dying bandit had time to talk
 - Afterwards, rushes to clean up the apothecary's still-house the bandits supplied, because it leads to the Choir
@@ -279,8 +281,8 @@ The first enemy the father meets, without ever seeing him.
 
 - Their ultimate weapon is a revenant dragon — a dragon corpse reanimated with dozens of bound spirits, controlled via a resonance cage receiver
 - The transmitter/receiver system was built by the wife; the Choir secretly added the dragon's receiver
-- Their containment cages hold operational resources (reagents, bound spirits) and future threats intended as repeatable crises
-- The daughter's Arc V sabotage locks the cages permanently and makes the dragon unkillable — crippling their long game but unleashing an uncontrollable catastrophe
+- The daughter's Arc V sabotage destroys the transmitter after the dragon is awake — the dragon can no longer be controlled.
+  Outed, the Choir pulls the plug and leaves her alone
 
 **What is TBD:**
 
