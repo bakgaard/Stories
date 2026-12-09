@@ -35,6 +35,64 @@ Their operations include the use of **undead** — enforcers, disposable soldier
 They do not worship death or serve a death god.
 They treat the dead as a resource, which puts them in direct territorial conflict with the Raven Queen.
 
+## The Souls — Ember-salt, the Plague, and the Pull
+
+See [arcs/convergence.md](../arcs/convergence.md) for how this plays out on the page.
+
+### Ember-salt
+
+Before the machine was ready, the Choir caught ordinary souls by hand.
+Ember-salt is placed near the dying — hospices, plague wards, gallows, battlefields — and catches the soul before it can cross.
+Each grain is one soul.
+It burns warm.
+
+Inside the Choir it is sold as a rare, dangerous mineral.
+It travels in lead-lined cases that nobody opens, because it is "dangerous to handle."
+Slow to gather, small, hard to get: the daughter counts it in her ledger.
+
+### The plague
+
+The Ghoul Master spreads a plague: a zombie-potion.
+Tobin Hask was a field test, the last man left alive after the wife's visit to the camp.
+The Ghoul Master does not harvest souls.
+Where they go is someone else's department.
+
+### The pull
+
+Once a body turns, its soul is forfeit: the Raven Queen cannot take it.
+It is not trapped inside the undead, which are empty.
+Once the machine is ready, it pulls the forfeit souls to itself.
+Only the contaminated.
+Ordinary deaths cross to the Raven Queen as they should.
+
+The pulled souls are visible as green streaks, all running in one direction.
+The father can see them.
+Ember-salt becomes obsolete.
+
+Before the machine was ready, a contaminated soul had nowhere to go.
+Tobin's turned green, tore loose, and vanished — lost, not stolen.
+
+Inside the Choir, the streaks are explained to the daughter as **prayers**: people in need, reaching the machine for protection.
+
+### The pitch
+
+What the daughter was told the machine is: a defence for everyone.
+The Council lets the wards fail where the poor live.
+The Choir is building something that protects the people who cannot pay.
+
+### The gate
+
+The daughter is later held captive inside the machine, behind a gate built from the wife's own resonance-cage architecture.
+Reading it, the wife sees a seal that holds while the signal is off and releases when it is on.
+The Choir built it to be read correctly by exactly one person.
+She switches the machine on.
+
+The gate is a dummy.
+It does not open; it was never going to.
+Reading her own lattice, she sees that the power is not flowing to the gate at all.
+It is being sent somewhere else.
+That is the moment she knows she has been used — too late to stop what she started.
+
 ## The Undead — The Revenant Dragon
 
 The Choir's ultimate weapon is a **revenant dragon** — a dragon corpse reanimated with dozens of bound spirits lashed together as a crude animating intelligence.
@@ -107,6 +165,14 @@ The daughter's real contribution to the Choir was not magical — it was **logis
 She helped organise the supply chain: the movement of reagents, materials, and resources into the containment network.
 She knows what is in the cages because she helped put it there.
 She does not know about the dragon — the Choir's compartmentalisation kept it outside her visibility.
+
+Concretely, she keeps a ledger: ember-salt, machine parts (transmitter components, and a "harness" nobody explains — the dragon's receiver), and the delivery address.
+She believes she is counting a rare mineral for a machine that will protect the poor.
+She is counting souls.
+
+She first understands this at the twist chapter, when she watches a soul torn away at the turning and streaking off — the same green as the "prayers."
+She decides to leave and go back to him, and is captured.
+Learning she was leverage comes later, while she is held, and is what turns horror into sabotage.
 
 ### The Daughter's Sabotage (Arc V)
 

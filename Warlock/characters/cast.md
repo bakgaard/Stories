@@ -5,7 +5,7 @@
 ## The Father / The Warlock
 
 **Role:** Protagonist.
-Our only POV.
+POV character — alternating chapters with the daughter.
 **Status:** Active — pact sealed with The Raven Queen
 
 **What we know:**
@@ -30,8 +30,8 @@ Uncertain what he lost in the process.
 ## The Daughter
 
 **Role:** The wound.
-The absence.
-Then, in Arc V, a real person.
+The absence, to the father.
+POV character — alternating chapters with the father, close third, knowing only what she knows.
 **Status:** With The Veiled Choir — not captive in the traditional sense
 
 **What we know:**
@@ -48,14 +48,26 @@ Then, in Arc V, a real person.
 - She destroys the transmitter as calculated revenge — recognises her own architecture, knows the structural weaknesses, and locks the containment cages permanently, severing the Choir's supply chain and long game
 - She does not know a receiver was attached to a revenant dragon — the Choir's compartmentalisation kept it outside her visibility
 - Her sabotage makes the dragon permanently unkillable via the transmitter
+- A reformer: she left to change a broken system, and her parents are deep inside it
+- The pitch she believed: the machine is a defence for the people the Council abandons
+- Keeps a ledger of ember-salt (she thinks it is a rare mineral; it is caught souls), machine parts, and the delivery address
+- Is told the green streaks of pulled souls are prayers
+- Carries the family ring
+- **The twist chapter:** the father finds her and does not recognise her.
+  A contaminated body loses its soul, turns undead, and attacks him; he kills it.
+  She sees all of it and understands.
+  She decides to go back to him, and is taken, calling *"Dad!"*
+  She leaves him the ring and the address.
+  Her chapter replays the meeting from about five minutes earlier (see [convergence.md](../arcs/convergence.md))
 
 **What is TBD:**
 
 - Her final choice in Arc V — does she come home, and on whose terms?
 - What she thinks of the father by the time they meet
 
-**Arc trajectory:** Exists as a ghost for most of the book — built from the father's memory and other people's descriptions.
-When she finally appears, she will not match what he remembered.
+**Arc trajectory:** To the father, a ghost for most of the book — built from memory and other people's descriptions.
+To the reader, a person in her own chapters.
+When he finally finds her, he does not recognise her.
 That is the point.
 
 ---
@@ -85,8 +97,13 @@ That is the point.
 - She was being steered — allowed to succeed at the parts that served the Choir, blocked at the parts that didn't
 - Does not apologise.
   Is not certain she should.
-- Is only ever seen through the father's observations.
-  Her interiority is never directly accessible.
+- Is only ever seen through the father's and the daughter's observations.
+  Her interiority is never directly accessible — no POV.
+- Takes a different road from the father: her new recruits tell her who they worked with and what they traded, and she goes after the money — more manpower, the suppliers, the machine's supplier, the machine
+- End goal: find whoever took her daughter, crush them, then take power in the city
+- At the machine, finds the daughter held behind a gate built from her own architecture, which reads as if switching the machine on will open it.
+  She switches it on.
+  The gate is a dummy and stays shut; she sees the power being sent somewhere else, and the dragon wakes
 
 **What is TBD:**
 
@@ -106,6 +123,9 @@ That is the point.
 - Left after a vicious argument with the father
 - His methods on his own are darker than expected
 - Has made contacts and done things he won't account for
+- No POV
+- His squad works missing-persons bounties — the plague's disappearances
+- Hired as freelance muscle through one of the wife's lieutenants; he does not know who stands at the top
 - Crosses paths with the father in Arc III — tension, not reconciliation, then splits again
 - His moral arc runs parallel to the father's and may converge or diverge at the worst moment
 
@@ -159,7 +179,7 @@ Bailiff.
 - **Arrival:** he appears after the first death the father witnesses under the pact.
   That death is also the first time the father sees someone turned undead — one event, not two.
 - **The stolen memory:** the father's first attempt at the pact's duty fails.
-  He begins to hear the dying man's last moments, then the man's soul rises as a white-blue wisp, turns green, and is pulled away — possibly to feed the revenant dragon.
+  He begins to hear the dying man's last moments, then the man's soul rises as a white-blue wisp, turns green, tears loose, and vanishes — the machine is not yet ready to receive it.
   The memory goes with it and is lost; the corpse rises empty.
   His first entry is only the dying man's last half-sentence.
 - **The notebook arrives already written in:** strangers' last words, each in a different hand, out of order — the Queen's forced message, which the father must reorder to find the still-house.
@@ -224,10 +244,13 @@ The first enemy the father meets, without ever seeing him.
 
 - Works for, or on behalf of, the Veiled Choir
 - Forces a potion on the chained bandit and stabs him, turning him undead as he dies
+- His job is to spread a plague — the zombie-potion.
+  At the camp he was cleaning up, and tested it on the last man the wife left alive.
+- He does not harvest souls; where they go is not his department
 - Watches from cover to see whether the potion takes
 - Does not know who or what the father is — only that he has been discovered, and that the dying bandit had time to talk
 - Afterwards, rushes to clean up the apothecary's still-house the bandits supplied, because it leads to the Choir
-- Never seen directly in the scene: the single POV only shows his traces
+- Never seen directly in the scene: the father's POV only shows his traces
 
 **What is TBD:**
 

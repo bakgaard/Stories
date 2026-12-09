@@ -1,5 +1,8 @@
 # Arc Breakdown — *The Warlock's Vigil*
 
+**POV:** alternating close third — the father and the daughter.
+For what every character is doing after the first death, and how their roads meet, see [convergence.md](convergence.md).
+
 ---
 
 ## ARC I — *The Wound*
@@ -58,7 +61,7 @@
 - The first death he witnesses under the pact is also the first time he sees someone turned undead.
   One event.
   He kneels by the dying man and starts to hear his last moments — a name, a smell, a fragment.
-  Then his soul is pulled away — a white-blue wisp turning green — the memory is lost with it, and the corpse stands up.
+  Then his soul is torn away — a white-blue wisp turning green, then gone — the memory is lost with it, and the corpse stands up.
   His first attempt at the pact's duty fails: what belonged to the Queen has been stolen.
   Afterwards, the Raven Queen's guide arrives: a talking squirrel, laidback, helpful, and insistent on the vow.
   He gives the father the notebook for the memories of the dying, and reminds him to write in it.
@@ -96,6 +99,11 @@
   But she wasn't asking the same questions.
   She was providing information to someone.
   The father misreads this — has to.
+- The father follows the plague road; the wife takes the money road.
+  Their paths do not run together.
+- The machine wakes.
+  The father starts seeing contaminated souls streak away in one direction.
+- Daughter chapters: the ledger, ember-salt, the "prayers," the pitch she believes in.
 
 **Open brainstorm:**
 
@@ -128,6 +136,16 @@
 - Pact escalates: another memory taken.
   Her voice is gone now.
   He works from a sketch to remember her face, and the sketch is wrong.
+- **The twist chapter** (after the face is gone): he finds her and does not recognise her.
+  A contaminated body loses its soul, turns undead, and attacks him; he kills it.
+  She sees all of it and understands what the prayers are.
+  She is taken, calling *"Dad!"*
+  She leaves the family ring and the delivery address.
+  The next chapter replays it from her side, starting about five minutes earlier.
+- The wife reaches the machine, finds the daughter held behind a gate built from her own architecture, and switches the machine on.
+  The gate is a dummy and stays shut.
+  She sees the power being sent somewhere else.
+  The dragon wakes.
 - The Raven Queen is more directly present — not hostile, simply watching with the patience of something that has already seen the ending.
 
 **Open brainstorm:**

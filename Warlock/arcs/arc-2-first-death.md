@@ -20,7 +20,7 @@ One event, as established in [arc-breakdown.md](arc-breakdown.md).
 
 ## The POV constraint
 
-Single POV means the reader never sees the Ghoul Master.
+This is a father chapter, and the reader never sees the Ghoul Master.
 Everything he does must reach the page as evidence: something the bandit says, something the father half-notices, something the squirrel reacts to.
 The reader should be able to reread the chapter later and find him in it.
 
@@ -167,9 +167,11 @@ In a sense he is right.
 
 A wisp rises from the body — bright, white-blue, what the Queen is owed.
 It lifts toward the father.
-Then it turns green, sickly and sudden, and is pulled away.
+Then it turns green, sickly and sudden, and tears loose.
 Not back into the body.
-Away — somewhere else, to someone else.
+It simply comes apart and is gone.
+(The machine is not yet ready; a contaminated soul has nowhere to go.
+Later in the book, the same green souls will streak away in one direction.)
 
 The memory goes with it.
 It is lost.
@@ -393,12 +395,17 @@ The Ghoul Master knew them, which is why Tobin was a convenient test subject aft
 
 - **The memory is not trapped in the corpse.**
   It leaves with the soul.
-  The soul is visible as a wisp, white-blue, that turns green and is pulled away — possibly to feed the revenant dragon.
-- That makes the Choir's undead at the low end *emptied shells*, not bound spirits in their own bodies.
-  The souls go elsewhere.
-  If they go to the dragon, every husk the father puts down was also a soul added to the thing he will face in Arc V.
+  The soul is visible as a wisp, white-blue, that turns green, tears loose, and vanishes.
+- **Tobin's soul is lost, not stolen.**
+  The Choir's machine is not ready yet.
+  Once it is, the souls of the contaminated are pulled to it, and ordinary deaths are not (see [convergence.md](convergence.md)).
+- **Forfeit.**
+  Once a body turns, its soul is forfeit — the Queen cannot take it.
+  Before the machine is ready it is destroyed; afterwards it is pulled to the machine.
+  The undead themselves are empty.
 - **The Queen speaks through endings.**
   She cannot simply give information; she can only pass on what her dead saw, in their words.
   The dying woman who whispers the daughter's name in Arc II's approach is the same mechanism.
-- The Ghoul Master trails the wife's operations and harvests what she leaves behind, which is consistent with the Choir's steering of her (see [veiled-choir.md](../lore/veiled-choir.md), Phase 2).
+- The Ghoul Master trails the wife's operations and cleans up behind her, which is consistent with the Choir's steering of her (see [veiled-choir.md](../lore/veiled-choir.md), Phase 2).
+  His job is the plague; Tobin, the last man left alive, was a convenient test.
 - The shortsword is a wedding gift from the wife that he never used (see [the-father-backstory.md](../characters/the-father-backstory.md)).

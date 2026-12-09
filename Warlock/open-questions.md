@@ -20,9 +20,19 @@ Grouped by topic.
   The Choir's necromantic operations could drag them back — a collision of past and present.
 - His name — still considering withholding or delaying.
 
+## The Convergence (see [arcs/convergence.md](arcs/convergence.md))
+
+- Is there an earlier chance meeting between father and daughter, or is the twist chapter the first?
+- Whose body loses its soul and turns undead in the twist chapter — a stranger, a Choir worker, someone she knows?
+- Who takes the daughter in the twist chapter: the Ghoul Master, or the mentor who recruited her, turning openly evil in front of her?
+- How the ring and the address reach the father — and whether the squirrel recognises the ring first.
+- Is "switching the machine on" the transmitter going ON — and does the wife recognise it as the one she built?
+- Do the wife and the son know he is working for her?
+
 ## The Daughter
 
 - Her final choice — does she come home, and on whose terms?
+- How and where she learns, while held, that she was leverage against her mother.
 - What she thinks of the father by the time they meet.
 - How does she react when she learns the dragon was connected to the transmitter she destroyed?
 

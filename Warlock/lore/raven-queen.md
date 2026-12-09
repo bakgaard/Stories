@@ -60,6 +60,14 @@ But she knows undead are being created or summoned, and she needs to know who, w
 That information lives in the underworld: smuggling routes for necromantic reagents, black market corpse trades, mercenary contracts for "silent soldiers."
 The father's pact duties — collecting dying memories, cutting away corruption — are also intelligence operations that map the necromantic supply chain feeding the Choir.
 
+She observes.
+She does not interfere in the world directly; the father is how she acts.
+
+**What she is losing.**
+Ember-salt catches ordinary souls before they reach her.
+Once the Choir's machine is ready, every soul of the plague's contaminated is pulled to it instead — green streaks the father can see, all running one way.
+Ordinary deaths still cross to her.
+
 He thinks he is serving the pact to find his daughter.
 He is.
 But he is also her ground-level asset in a territorial war against the undead.
@@ -75,7 +83,7 @@ He is not a softer face of the goddess.
 He is her bailiff with good manners.
 
 He arrives after the father's first witnessed death — a death that ends in someone being turned undead.
-The dying man's soul, and with it the memory the father had begun to collect, is pulled away before it can cross — a white-blue wisp turning green — and the corpse rises empty.
+The dying man's soul, and with it the memory the father had begun to collect, is torn away before it can cross — a white-blue wisp turning green, then gone — and the corpse rises empty.
 The guide is sent because she noticed a theft, not because it was time.
 He brings the notebook the memories of the dying are recorded in, and makes sure the father writes in it.
 
